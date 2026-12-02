@@ -2,9 +2,9 @@
 Contributors: yithemes
 Tags: popup, popups, custom popup, woocommerce popup, pop-up
 Requires PHP: 8.0
-Requires at least: 6.9
-Tested up to: 7.1
-Stable tag: 1.61.0
+Requires at least: 7.0
+Tested up to: 7.2
+Stable tag: 1.62.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -59,6 +59,10 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 4. Popup in front page
 
 == Changelog ==
+
+= 1.62.0 - Released on 01 December 2026 =
+* New: support for WordPress 7.2
+* New: support for WooCommerce 11.4
 
 = 1.61.0 - Released on 05 November 2026 =
 * New: support for WooCommerce 11.3
